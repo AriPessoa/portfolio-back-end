@@ -1,4 +1,4 @@
-# 🔌 Portfolio API - NestJS & MongoDB (Ainda não finalizado)
+# 🔌 Portfolio API - NestJS & MongoDB (Em desenvolvimento)
 
 Esta é a API RESTful que alimenta o meu portfólio profissional. Desenvolvida com **NestJS**, ela gerencia de forma escalável as informações de experiências, projetos e habilidades, utilizando **MongoDB Atlas** como banco de dados.
 
